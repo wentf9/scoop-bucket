@@ -1,0 +1,31 @@
+{
+    "version": "0.17.0",
+    "description": "Single-binary SSH/SFTP operations and guardrailed AI automation CLI",
+    "homepage": "https://github.com/wentf9/xops-cli",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/wentf9/xops-cli/releases/download/v0.17.0/xops-windows-amd64.zip",
+            "hash": "72603b156b46e21a9d9f3d5c652f2b581172a6c9b9e9af64f36df1f02f4463fa"
+        },
+        "arm64": {
+            "url": "https://github.com/wentf9/xops-cli/releases/download/v0.17.0/xops-windows-arm64.zip",
+            "hash": "39e700e890653428ccf8ab78e598333119636b4363d2bf515e9d3db194629ca8"
+        }
+    },
+    "bin": "xops.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/wentf9/xops-cli/releases/download/v$version/xops-windows-amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/wentf9/xops-cli/releases/download/v$version/xops-windows-arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}
